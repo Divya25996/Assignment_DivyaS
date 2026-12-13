@@ -1,0 +1,14 @@
+1) Employee ID	Name	Department	Report ID
+Ans : //table//tr/th
+
+2) 501 502 503 504 505 506 507 508 509 510
+Ans: //table//tr/td[4]
+
+3)EMP105	Arjun Desai	Finance	505
+Ans: //table//tr[td[1]='EMP105']
+
+4)EMP101 EMP102 EMP103 EMP104.....EMP110
+Ans: //table//tr//td[1]
+
+5)Engineering Marketing Sales Human Resources Finances
+Ans: //table//tr//td[3]

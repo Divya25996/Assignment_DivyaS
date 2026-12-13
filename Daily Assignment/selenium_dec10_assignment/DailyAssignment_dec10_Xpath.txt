@@ -1,0 +1,17 @@
+
+
+1. reach rahul sharma using text
+Ans : //*[text() ='Rahul Sharma']
+
+
+2. reach 79999 using class 
+Ans :  (//*[@class='price'])[1]
+
+3. reach laptop using text and startswith
+Ans : //*[starts-with(text(),'Laptop')]
+
+4. reach java from there go to table tag
+Ans : //*[contains(text(),'Java')]/ancestor::table
+
+5. go to label i agree to terms using text() and contains
+Ans : //label[contains(text(),'I agree to terms and conditions')]
